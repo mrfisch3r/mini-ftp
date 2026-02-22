@@ -1,0 +1,2 @@
+This is a sample file to UPLOAD from client to server.
+If the upload works, the server should create: newSample_upload.txt

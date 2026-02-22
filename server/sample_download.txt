@@ -1,0 +1,2 @@
+This is a sample file to DOWNLOAD from server to client.
+If the download works, the client should create: newSample_download.txt
